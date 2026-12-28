@@ -1,0 +1,91 @@
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Heading Styling */
+.heading {
+    color: navy;
+    text-align: center;
+    background-color: lightblue;
+    border: 3px solid navy;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+/* Paragraph Styling */
+#intro {
+    color: darkgreen;
+    background-color: white;
+    font-size: 18px;
+    padding: 15px;
+    margin: 20px;
+    border: 2px solid green;
+    border-radius: 8px;
+}
+
+/* Box Styling */
+.box {
+    background-color: lightyellow;
+    border: 3px solid brown;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+/* Subheading Styling */
+h2 {
+    color: darkred;
+    text-align: center;
+}
+
+/* List Styling */
+ul {
+    background-color: white;
+    border: 2px solid gray;
+    padding: 25px 40px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+li {
+    padding: 8px;
+    margin: 5px;
+}
+
+/* Link Styling */
+a {
+    color: blue;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* Button Styling */
+button {
+    background-color: navy;
+    color: white;
+    padding: 12px 25px;
+    border: 2px solid navy;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Button Hover Effect */
+button:hover {
+    background-color: green;
+    border-color: green;
+}
